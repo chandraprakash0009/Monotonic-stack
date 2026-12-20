@@ -43,7 +43,13 @@ Constraints:
 
 1 <= nums.length <= 1000
 -109 <= nums[i] <= 109
- 
+
+### Approach
+Instead of iterating over each possible subarray and then finding the minimum and maximum element, we can use montonic stack.
+For each element in the array, we will find the range till which the current element is greatest and smallest as well. 
+By doing so, we will be able to find that how many times the current element will contribute positively and negatively
+
+### Here is the java code which follows the same above approach
 
 ```
 class Solution {
